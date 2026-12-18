@@ -13,6 +13,20 @@ Built for **Robofest-Gujarat 6.0** (aerial proof of concept): fly a mine field *
 > **Safety:** this repository controls a flying machine with spinning propellers. Read
 > [docs/safety-and-decisions.md](docs/safety-and-decisions.md) before running anything that arms motors.
 
+## Gallery
+
+![Jatayu drone, side view: Raspberry Pi 4 on the front, 4S LiPo on the rear, red three-blade props](media/photos/jatayu-drone-side-view.jpg)
+
+*Jatayu on the bench: Raspberry Pi 4B and camera at the front, battery at the rear, ArduPilot flight controller in the middle.*
+
+| Daytime field flight test | Night courtyard flight test |
+|---|---|
+| [![Daytime flight test](media/previews/flight-test-field-daytime.gif)](media/videos/flight-test-field-daytime.mp4) | [![Night flight test](media/previews/flight-test-night-courtyard.gif)](media/videos/flight-test-night-courtyard.mp4) |
+| Click for the full video (about 76 s) | Click for the full video (about 73 s) |
+
+These are flight tests of the autonomous / voice-command start setup. Downward-camera footage recorded on the drone itself
+is in [light-data/videos](flight-data/videos), and the marked photos and maps from each run are in [light-data/pi-runs](flight-data/pi-runs).
+
 ## What it does
 
 - **GPS-free navigation:** position from an optical-flow + lidar sensor (MicoAir MTF-01) fused by ArduPilot's EKF3;
@@ -87,6 +101,7 @@ More wiring, power and radio notes: [`code/deploy/WIRING.md`](code/deploy/WIRING
 |---|---|
 | [`code/`](code) | Mission code that runs on the Pi: `main.py` (missions), `drone.py` (MAVLink), `config.py` (all tunables), `jatayu.py` + `voice.py` (voice launcher), `leds.py`, `vision.py`, `visual_odometry.py`, tests in `tools/`, ESP32 sketch in `hardware/`, systemd units in `deploy/` |
 | [`docs/`](docs) | Hardware, Raspberry Pi setup, flight-controller parameters, safety decisions, development log, roadmap, flight-log index |
+| [`media/`](media) | Photo and flight-test videos with GIF previews |
 | [`flight-data/`](flight-data) | Flight-controller logs (`.bin`), Pi mission runs (photos, `marks.csv`, maps), camera videos |
 | [`parameters/`](parameters) | ArduPilot parameter files from each phase of the build |
 
