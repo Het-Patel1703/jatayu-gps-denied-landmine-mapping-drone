@@ -1,5 +1,11 @@
 # Jatayu — GPS-Denied Autonomous Landmine-Mapping Drone
 
+<p align="center">
+  <a href="media/videos/jatayu-indoor.mp4"><img src="media/previews/indoor.gif" width="440" alt="Jatayu flying indoors in front of a lab bench"></a>
+</p>
+
+<p align="center"><a href="media/videos/jatayu-indoor.mp4">Indoor flight · 6 s</a> &nbsp; · &nbsp; <a href="media/videos/jatayu-night.mp4">Night flight · 3 s</a> &nbsp; · &nbsp; <a href="docs/flight-log-index.md">Flight log index</a></p>
+
 **ArduPilot quadcopter + Raspberry Pi 4 companion computer + optical-flow navigation + offline voice control.**
 Built for **Robofest-Gujarat 6.0** (aerial proof of concept): fly a mine field **without GPS**, find coloured
 "landmine" targets with a camera, avoid poles, map what it saw, and land.
@@ -15,6 +21,12 @@ The competition uses coloured markers as stand-ins for mines. Flight logs docume
 > [docs/safety-and-decisions.md](docs/safety-and-decisions.md) before running anything that arms motors.
 
 ## Gallery
+
+| In flight · overhead view | On the bench · electronics |
+|:---:|:---:|
+| [![Jatayu seen from above](media/photos/jatayu-overhead.jpg)](media/photos/jatayu-overhead.jpg) | [![Flight controller and companion computer](media/photos/jatayu-electronics.jpg)](media/photos/jatayu-electronics.jpg) |
+
+The two external camera clips above are silent excerpts. For onboard footage matched to specific flights, see the [video index](docs/flight-log-index.md).
 
 ![Jatayu drone, side view: Raspberry Pi 4 on the front, 4S LiPo on the rear, red three-blade props](media/photos/jatayu-drone-side-view.jpg)
 
