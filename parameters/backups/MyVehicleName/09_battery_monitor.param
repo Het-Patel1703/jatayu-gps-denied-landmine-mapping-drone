@@ -1,0 +1,5 @@
+BATT_AMP_PERVLT,66.699997  # Copied from the connected flight controller
+BATT_CURR_PIN,15  # Copied from the connected flight controller
+BATT_MONITOR,4  # Selected in component editor window
+BATT_VOLT_MULT,10.89989
+BATT_VOLT_PIN,14  # Copied from the connected flight controller

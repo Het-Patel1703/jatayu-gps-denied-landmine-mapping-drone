@@ -1,0 +1,21 @@
+MOT_PWM_MAX,2000
+MOT_PWM_MIN,1000
+MOT_SPIN_ARM,0.1
+MOT_SPIN_MAX,0.95
+MOT_SPIN_MIN,0.15
+MOT_THST_EXPO,0.45
+NTF_BUZZ_TYPES,1
+NTF_LED_TYPES,122887
+SERVO1_FUNCTION,36  # Copied from the connected flight controller
+SERVO1_MAX,1900  # Copied from the connected flight controller
+SERVO1_MIN,1100  # Copied from the connected flight controller
+SERVO2_FUNCTION,33  # Copied from the connected flight controller
+SERVO2_MAX,1900  # Copied from the connected flight controller
+SERVO2_MIN,1100  # Copied from the connected flight controller
+SERVO3_FUNCTION,34  # Copied from the connected flight controller
+SERVO3_MAX,1900  # Copied from the connected flight controller
+SERVO3_MIN,1100  # Copied from the connected flight controller
+SERVO4_FUNCTION,35  # Copied from the connected flight controller
+SERVO4_MAX,1900  # Copied from the connected flight controller
+SERVO4_MIN,1100  # Copied from the connected flight controller
+TKOFF_RPM_MIN,0

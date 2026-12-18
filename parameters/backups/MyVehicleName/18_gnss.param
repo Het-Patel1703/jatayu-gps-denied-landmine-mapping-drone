@@ -1,0 +1,8 @@
+BRD_BOOT_DELAY,0
+BRD_SAFETY_DEFLT,0
+GPS_AUTO_SWITCH,1
+GPS1_TYPE,0  # Defined in GNSS Receiver specifications above
+NTF_LED_TYPES,122887
+SERIAL3_PROTOCOL,5  # Defined in GNSS Receiver specifications above
+SERIAL4_PROTOCOL,33
+WPNAV_RADIUS,200
