@@ -4,8 +4,9 @@
 Built for **Robofest-Gujarat 6.0** (aerial proof of concept): fly a mine field **without GPS**, find coloured
 "landmine" targets with a camera, avoid poles, map what it saw, and land.
 
-`drone` `uav` `quadcopter` `ardupilot` `mavlink` `raspberry-pi` `gps-denied` `optical-flow` `visual-odometry`
-`autonomous-navigation` `landmine-detection` `opencv` `voice-control` `vosk` `esp32`
+[Flight results](#results) · [Test videos](flight-data/videos) · [System architecture](#system-architecture) · [Offline quick start](#quick-start-no-hardware-needed) · [Known limitations](#known-limitations)
+
+The competition uses coloured markers as stand-ins for mines. Flight logs document navigation performance. They do not establish real-world mine detection capability.
 
 > **Status: work in progress, flown in real tests.** The flight path, corners and heading are verified in real
 > flights (see [Results](#results)). Several newer features (voice start, 8 x 8 grid, distance-sensor height
