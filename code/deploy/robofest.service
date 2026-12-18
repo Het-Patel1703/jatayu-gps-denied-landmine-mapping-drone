@@ -1,0 +1,23 @@
+# Competition-day autostart: the mission program starts when the Pi boots and then
+# WAITS FOR THE START BUTTON (GPIO17). Nobody needs to SSH in during the run.
+# Install / remove with deploy/install_service.sh. NOT enabled by default.
+[Unit]
+Description=Robofest PoC mission (waits for the start button)
+After=multi-user.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/pi/robofest/code
+Environment=PYTHONPATH=/home/pi/.local/lib/python3.13/site-packages
+Environment=PYTHONUNBUFFERED=1
+# Add known pole positions here if you measured them, e.g.  --obstacle 12,1.5
+ExecStart=/usr/bin/python3 /home/pi/robofest/code/main.py --task full
+# One attempt only. If it stops, it stays stopped (never re-arms by itself).
+Restart=no
+# Landing is requested when systemd stops the service (SIGTERM is handled in main.py)
+KillSignal=SIGTERM
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,24 @@
+# Voice-start autostart: when the Pi powers on, the launcher starts by itself, shows the state on the
+# LEDs and waits for "Jatayu ... start". NOTHING needs Wi-Fi, Bluetooth, SSH or a laptop:
+# microphone (offline Vosk model) -> flight controller (cable) -> camera (cable) -> LEDs (wire).
+# Install / remove with deploy/install_voice_service.sh. NOT enabled by default.
+[Unit]
+Description=Jatayu voice launcher (waits for "Jatayu start")
+After=multi-user.target sound.target
+Conflicts=robofest.service
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/pi/robofest/code
+Environment=PYTHONPATH=/home/pi/.local/lib/python3.13/site-packages
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 /home/pi/robofest/code/jatayu.py
+# If only the listener crashes, listen again. A mission is a separate program and is never restarted by this.
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGTERM
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target
