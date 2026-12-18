@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 900" width="1180" height="900" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1180" height="900" fill="#ffffff"/>
+<text x="590" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#111">Jatayu F1 wiring (Raspberry Pi 4B, 40-pin header) - power everything OFF while wiring</text>
+<rect x="470" y="60" width="240" height="610" rx="10" fill="#e9f3ff" stroke="#444" stroke-width="2"/>
+<text x="590.0" y="86" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">Raspberry Pi 4B</text>
+<text x="590.0" y="105" text-anchor="middle" font-size="12" fill="#444">(physical pin numbers in brackets)</text>
+<circle cx="470" cy="125" r="5.5" fill="#f77f00" stroke="#fff" stroke-width="1.5"/>
+<text x="484" y="129" text-anchor="start" font-size="12" fill="#111" font-weight="normal">3V3 [1]</text>
+<circle cx="470" cy="160" r="5.5" fill="#1d6fd1" stroke="#fff" stroke-width="1.5"/>
+<text x="484" y="164" text-anchor="start" font-size="12" fill="#111" font-weight="normal">GPIO18 [12]</text>
+<circle cx="470" cy="195" r="5.5" fill="#1d6fd1" stroke="#fff" stroke-width="1.5"/>
+<text x="484" y="199" text-anchor="start" font-size="12" fill="#111" font-weight="normal">GPIO19 [35]</text>
+<circle cx="470" cy="230" r="5.5" fill="#1d6fd1" stroke="#fff" stroke-width="1.5"/>
+<text x="484" y="234" text-anchor="start" font-size="12" fill="#111" font-weight="normal">GPIO20 [38]</text>
+<circle cx="470" cy="265" r="5.5" fill="#222222" stroke="#fff" stroke-width="1.5"/>
+<text x="484" y="269" text-anchor="start" font-size="12" fill="#111" font-weight="normal">GND [9]</text>
+<circle cx="470" cy="400" r="5.5" fill="#2a9d8f" stroke="#fff" stroke-width="1.5"/>
+<text x="484" y="404" text-anchor="start" font-size="12" fill="#111" font-weight="normal">GPIO12 [32]</text>
+<circle cx="470" cy="435" r="5.5" fill="#d62828" stroke="#fff" stroke-width="1.5"/>
+<text x="484" y="439" text-anchor="start" font-size="12" fill="#111" font-weight="normal">5V [2]</text>
+<circle cx="470" cy="470" r="5.5" fill="#222222" stroke="#fff" stroke-width="1.5"/>
+<text x="484" y="474" text-anchor="start" font-size="12" fill="#111" font-weight="normal">GND [14]</text>
+<circle cx="710" cy="125" r="5.5" fill="#7b2cbf" stroke="#fff" stroke-width="1.5"/>
+<text x="696" y="129" text-anchor="end" font-size="12" fill="#111" font-weight="normal">GPIO14 TXD [8]</text>
+<circle cx="710" cy="160" r="5.5" fill="#7b2cbf" stroke="#fff" stroke-width="1.5"/>
+<text x="696" y="164" text-anchor="end" font-size="12" fill="#111" font-weight="normal">GPIO15 RXD [10]</text>
+<circle cx="710" cy="195" r="5.5" fill="#222222" stroke="#fff" stroke-width="1.5"/>
+<text x="696" y="199" text-anchor="end" font-size="12" fill="#111" font-weight="normal">GND [6]</text>
+<circle cx="710" cy="290" r="5.5" fill="#8d6e00" stroke="#fff" stroke-width="1.5"/>
+<text x="696" y="294" text-anchor="end" font-size="12" fill="#111" font-weight="normal">GPIO17 [11]</text>
+<circle cx="710" cy="325" r="5.5" fill="#222222" stroke="#fff" stroke-width="1.5"/>
+<text x="696" y="329" text-anchor="end" font-size="12" fill="#111" font-weight="normal">GND [20]</text>
+<rect x="40" y="85" width="330" height="215" rx="10" fill="#f2ffe9" stroke="#444" stroke-width="2"/>
+<text x="205.0" y="111" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">INMP441 microphone (I2S)</text>
+<text x="54" y="292" text-anchor="start" font-size="11" fill="#444" font-weight="normal">away from props, hole out</text>
+<text x="54" y="129" text-anchor="start" font-size="12" fill="#111" font-weight="normal">VDD</text>
+<circle cx="370" cy="125" r="5.5" fill="#f77f00" stroke="#fff" stroke-width="1.5"/>
+<line x1="370" y1="125" x2="470" y2="125" stroke="#f77f00" stroke-width="3.5" stroke-linecap="round"/>
+<text x="54" y="164" text-anchor="start" font-size="12" fill="#111" font-weight="normal">SCK  (bit clock)</text>
+<circle cx="370" cy="160" r="5.5" fill="#1d6fd1" stroke="#fff" stroke-width="1.5"/>
+<line x1="370" y1="160" x2="470" y2="160" stroke="#1d6fd1" stroke-width="3.5" stroke-linecap="round"/>
+<text x="54" y="199" text-anchor="start" font-size="12" fill="#111" font-weight="normal">WS  (word select)</text>
+<circle cx="370" cy="195" r="5.5" fill="#1d6fd1" stroke="#fff" stroke-width="1.5"/>
+<line x1="370" y1="195" x2="470" y2="195" stroke="#1d6fd1" stroke-width="3.5" stroke-linecap="round"/>
+<text x="54" y="234" text-anchor="start" font-size="12" fill="#111" font-weight="normal">SD  (data out)</text>
+<circle cx="370" cy="230" r="5.5" fill="#1d6fd1" stroke="#fff" stroke-width="1.5"/>
+<line x1="370" y1="230" x2="470" y2="230" stroke="#1d6fd1" stroke-width="3.5" stroke-linecap="round"/>
+<text x="54" y="269" text-anchor="start" font-size="12" fill="#111" font-weight="normal">GND  and  L/R  (both to GND)</text>
+<circle cx="370" cy="265" r="5.5" fill="#222222" stroke="#fff" stroke-width="1.5"/>
+<line x1="370" y1="265" x2="470" y2="265" stroke="#222222" stroke-width="3.5" stroke-linecap="round"/>
+<text x="364" y="290" text-anchor="end" font-size="11" fill="#b00020" font-weight="bold">3.3 V ONLY - not 5 V</text>
+<rect x="40" y="335" width="330" height="215" rx="10" fill="#fff0f6" stroke="#444" stroke-width="2"/>
+<text x="205.0" y="361" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">8 x WS2812B addressable LEDs</text>
+<text x="205.0" y="380" text-anchor="middle" font-size="12" fill="#444">on top of the drone, nose to tail</text>
+<text x="54" y="404" text-anchor="start" font-size="12" fill="#111" font-weight="normal">DIN (data in)</text>
+<circle cx="370" cy="400" r="5.5" fill="#2a9d8f" stroke="#fff" stroke-width="1.5"/>
+<text x="54" y="439" text-anchor="start" font-size="12" fill="#111" font-weight="normal">5V</text>
+<circle cx="370" cy="435" r="5.5" fill="#d62828" stroke="#fff" stroke-width="1.5"/>
+<text x="54" y="474" text-anchor="start" font-size="12" fill="#111" font-weight="normal">GND</text>
+<circle cx="370" cy="470" r="5.5" fill="#222222" stroke="#fff" stroke-width="1.5"/>
+<rect x="395" y="391" width="50" height="18" rx="3" fill="#fff6d6" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="420.0" y="404" text-anchor="middle" font-size="11" fill="#5c4700">330 ohm</text>
+<line x1="370" y1="400" x2="395" y2="400" stroke="#2a9d8f" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="445" y1="400" x2="470" y2="400" stroke="#2a9d8f" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="370" y1="435" x2="470" y2="435" stroke="#d62828" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="370" y1="470" x2="470" y2="470" stroke="#222222" stroke-width="3.5" stroke-linecap="round"/>
+<text x="54" y="508" text-anchor="start" font-size="11" fill="#444" font-weight="normal">100-470 uF capacitor across 5V and GND at the strip</text>
+<text x="54" y="526" text-anchor="start" font-size="11" fill="#444" font-weight="normal">(long leg to 5V). Keep the data wire short.</text>
+<rect x="810" y="85" width="330" height="135" rx="10" fill="#f6efff" stroke="#444" stroke-width="2"/>
+<text x="975.0" y="111" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">Flight controller  (already wired)</text>
+<text x="975.0" y="130" text-anchor="middle" font-size="12" fill="#444">SERIAL1 pads - do not change</text>
+<text x="1126" y="129" text-anchor="end" font-size="12" fill="#111" font-weight="normal">RX  (listens)</text>
+<circle cx="810" cy="125" r="5.5" fill="#7b2cbf" stroke="#fff" stroke-width="1.5"/>
+<text x="1126" y="164" text-anchor="end" font-size="12" fill="#111" font-weight="normal">TX  (talks)</text>
+<circle cx="810" cy="160" r="5.5" fill="#7b2cbf" stroke="#fff" stroke-width="1.5"/>
+<text x="1126" y="199" text-anchor="end" font-size="12" fill="#111" font-weight="normal">GND</text>
+<circle cx="810" cy="195" r="5.5" fill="#222222" stroke="#fff" stroke-width="1.5"/>
+<line x1="710" y1="125" x2="810" y2="125" stroke="#7b2cbf" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="710" y1="160" x2="810" y2="160" stroke="#7b2cbf" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="710" y1="195" x2="810" y2="195" stroke="#222222" stroke-width="3.5" stroke-linecap="round"/>
+<text x="830" y="214" text-anchor="start" font-size="11" fill="#444" font-weight="normal">TX goes to RX and RX to TX (crossed)</text>
+<rect x="810" y="250" width="330" height="105" rx="10" fill="#fffbe6" stroke="#444" stroke-width="2"/>
+<text x="975.0" y="276" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">Start button (normally open)</text>
+<text x="975.0" y="295" text-anchor="middle" font-size="12" fill="#444">optional with voice; keep it as a backup</text>
+<text x="1126" y="294" text-anchor="end" font-size="12" fill="#111" font-weight="normal">leg 1</text>
+<circle cx="810" cy="290" r="5.5" fill="#8d6e00" stroke="#fff" stroke-width="1.5"/>
+<line x1="710" y1="290" x2="810" y2="290" stroke="#8d6e00" stroke-width="3.5" stroke-linecap="round"/>
+<text x="1126" y="329" text-anchor="end" font-size="12" fill="#111" font-weight="normal">leg 2</text>
+<circle cx="810" cy="325" r="5.5" fill="#222222" stroke="#fff" stroke-width="1.5"/>
+<line x1="710" y1="325" x2="810" y2="325" stroke="#222222" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="810" y="385" width="330" height="90" rx="10" fill="#eeeeee" stroke="#444" stroke-width="2"/>
+<text x="975.0" y="411" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">433 MHz receiver</text>
+<text x="975.0" y="430" text-anchor="middle" font-size="12" fill="#444">NOT CONNECTED - the Pi does not use it</text>
+<text x="824" y="450" text-anchor="start" font-size="12" fill="#333" font-weight="normal">Leave Pi pins 4, 13 and 25 free.</text>
+<text x="40" y="580" text-anchor="start" font-size="14" fill="#111" font-weight="bold">Wire colours</text>
+<line x1="40" y1="604" x2="80" y2="604" stroke="#d62828" stroke-width="4"/>
+<text x="90" y="609" text-anchor="start" font-size="13" fill="#111" font-weight="normal">5 V power (red)</text>
+<line x1="40" y1="628" x2="80" y2="628" stroke="#f77f00" stroke-width="4"/>
+<text x="90" y="633" text-anchor="start" font-size="13" fill="#111" font-weight="normal">3.3 V power (orange)</text>
+<line x1="40" y1="652" x2="80" y2="652" stroke="#222222" stroke-width="4"/>
+<text x="90" y="657" text-anchor="start" font-size="13" fill="#111" font-weight="normal">ground (black)</text>
+<line x1="40" y1="676" x2="80" y2="676" stroke="#1d6fd1" stroke-width="4"/>
+<text x="90" y="681" text-anchor="start" font-size="13" fill="#111" font-weight="normal">data (blue / teal / purple / gold)</text>
+<text x="40" y="730" text-anchor="start" font-size="12" fill="#444" font-weight="normal">Used: GPIO14/15 flight controller, GPIO17 button.</text>
+<text x="40" y="750" text-anchor="start" font-size="12" fill="#444" font-weight="normal">New: microphone GPIO18/19/20, LEDs moved from GPIO18 to GPIO12.</text>
+<text x="40" y="770" text-anchor="start" font-size="12" fill="#444" font-weight="normal">No pin is used twice.</text>
+</svg>
